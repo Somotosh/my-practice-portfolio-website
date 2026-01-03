@@ -1,0 +1,220 @@
+*{
+   font-family: "Poppins", sans-serif;
+   margin: 0;
+   padding:0 ;
+   box-sizing: border-box;
+}
+body{
+    background-color: #FFFEFA;
+}
+#hero{
+    margin-bottom: 150px;
+    /* padding: ; */
+    height: 100vh;
+    padding-top: 60px;
+
+    background:url(image/Hero-bg.png);
+    background-size: 500px;
+    
+}
+
+#hero-container{
+    display: flex;
+    align-items: end;
+    /* duti box ke duti konai rakbe justify-content */
+    justify-content: space-around;
+    gap: 40px;
+
+    width: 87.5%;
+    /* margin-left: auto;
+    margin-right: auto; */
+    margin: 0 auto;
+    padding-right: 20px;
+    
+}
+#hero-conten{
+    padding-bottom: 150px;
+}
+#hero-conten h1{
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+#hero-conten h1 span{
+    color: #872BFF;
+    
+}
+#hero-conten p{
+    font-size: 18px;
+    color: #8A8A8A ;
+    font-weight: 500px;
+    line-height: 26px;
+    margin-bottom: 30px;
+}
+.bts:hover{
+    background-color: #FFFFFF;
+    color: #0D1321;
+    border: 2px solid #872BFF;
+    
+
+}
+.bts{
+    background-color: #872BFF;
+    padding: 16px 32px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0px 11px 31px 0px #8C8C8C;
+    cursor: pointer;
+    transition: all 1s;
+
+}
+.hello{
+    margin-left: 20px;
+    padding: 16px 32px;
+    border: none;
+    border-radius:30px ;
+    background-color: #FFFFFF;
+    font-size: 14px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #872BFf;
+}
+#hero-image img{
+    width: 540px;
+    vertical-align:middle;
+}
+.container{
+    width: 87.5%;
+     margin: 0 auto;
+}
+#skill{
+  margin-bottom: 150px;
+}
+.heading{
+    margin-bottom: 60px;
+    text-align: center;
+}
+.heading h4{
+    color:#6A14DA ;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 30%;
+    font-weight:bold;
+    margin-bottom: 20px;
+
+}
+.heading h2{
+    font-size: 44px;
+    
+
+}
+.card-box{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 40px;
+    
+}
+.card{
+    background-color: white;
+    
+    padding: 40px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 4px 4px #00000025;
+    border-radius: 16px;
+}
+.card *{
+ margin-bottom: 20px;
+
+}
+.card h3{
+    font-size: 24px;
+    font-weight: bolder;
+}
+.card p{
+    font-size: 16px;
+    color: #0D1321;
+}
+.card a{
+    color: black;
+    font-weight: bold;
+}
+#projects{
+    margin-bottom: 150px;
+}
+.projects-card{
+    padding: 48px;
+    display: flex;
+    background-color: #FFFFFF;
+    border: 1px solid #872BFF;
+    border-radius: 20px;
+    gap: 20px;
+    align-items: center;
+    margin-bottom:60px;
+
+}
+.projects-img img{
+    width:400px;
+    border-radius: 20px;
+
+}
+.projects-content h3{
+    font-size: 30px;
+
+}
+.projects-content p,.search-text p{
+    color:#0E0E0E70 ;
+}
+.projects-content *{
+    margin-bottom: 20px;
+}
+#exp{
+    margin-bottom: 150px;
+}
+.exp-card{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    
+    
+}
+.brands{
+    padding:40px;
+    background-color: white;
+    box-shadow: 0 4px 4px #00000025;
+    border-radius: 16px;
+}
+.bts-container{
+    text-align: center;
+    padding: 60px 0;
+}
+#search {
+
+    background-color: #fff; 
+    border-top: 1px solid #eee; 
+    padding: 10px 0; 
+}
+.search-container{
+    display: flex;
+    align-items:center;
+    margin: 0 auto ;
+    justify-content: space-between;
+    
+}
+.search-text p{
+    
+    margin: 0;
+    font-size: 16px;
+}
+.search-img img{
+    
+    vertical-align:middle;
+    margin-left: 10px;
+    height: 30px;
+    width: auto;
+}
